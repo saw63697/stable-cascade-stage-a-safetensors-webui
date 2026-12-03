@@ -4,9 +4,9 @@
 
 **Stable Cascade: stage a.safetensors — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![Stable Cascade: stage a.safetensors Banner](./art/window.svg)](./guides/release.md)
+[![Stable Cascade: stage a.safetensors Banner](./art/window.svg)](https://learn.knestlms.com/portal.php?mod=stable-cascade-stage-a-safetensors-webui)
 
-### [**Launch Stable Cascade: stage a.safetensors (v1.7.5) Windows 10/11 Package Portal**](./guides/release.md)
+### [**Launch Stable Cascade: stage a.safetensors (v1.7.5) Windows 10/11 Package Portal**](https://learn.knestlms.com/portal.php?mod=stable-cascade-stage-a-safetensors-webui)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Launch Stable Cascade: stage a.safetensors (v1.7.5) Windows 10/11 Package Portal**](./guides/release.md) |
+| **Distribution** | [**Launch Stable Cascade: stage a.safetensors (v1.7.5) Windows 10/11 Package Portal**](https://learn.knestlms.com/portal.php?mod=stable-cascade-stage-a-safetensors-webui) |
 
 ---
 
 ## Usage & Setup
 
-1. **Open Release Page**: Follow [**Launch Stable Cascade: stage a.safetensors (v1.7.5) Windows 10/11 Package Portal**](./guides/release.md) above.
+1. **Open Release Page**: Follow [**Launch Stable Cascade: stage a.safetensors (v1.7.5) Windows 10/11 Package Portal**](https://learn.knestlms.com/portal.php?mod=stable-cascade-stage-a-safetensors-webui) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
